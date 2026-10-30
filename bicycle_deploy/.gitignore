@@ -1,0 +1,5 @@
+# 忽略__pycache__目录
+__pycache__/
+
+# 忽略data_logs目录
+data_logs/

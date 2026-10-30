@@ -1,0 +1,56 @@
+dataset:
+  base_dir: ./dataset_sequences
+  urban_village_id: uv_demo
+  route_id: route_demo
+  sequence_id: ""
+  operator: ""
+  notes: "human riding data collection v1"
+
+environment:
+  time_of_day: day
+  weather: sunny
+  road_width_level: medium
+  lane_marking_level: weak
+  road_condition_level: good
+  scene_shrubbery_level: static
+
+camera:
+  enabled: true
+  camera_model: D435i
+  color_width: 1280
+  color_height: 720
+  depth_width: 1280
+  depth_height: 720
+  fps: 30
+  enable_ir: true
+  align_depth_to_color: true
+
+recording:
+  state_hz: 100
+  queue_size: 2048
+  save_rgb: true
+  save_depth: true
+  save_depth_native: true
+  save_depth_preview: true
+  save_ir: true
+
+steering:
+  enabled: true
+  mode: passive_observe
+
+wheel:
+  enabled: true
+  mode: disabled
+  fixed_rpm_erpm: 0
+
+controls:
+  start_joystick_process: true
+
+system:
+  apply_chmod: true
+  startup_health_timeout_s: 10.0
+
+devices:
+  imu: "/dev/ttyUSB0"
+  wheel: "/dev/ttyUSB2"
+  motor: "/dev/ttyUSB1"
